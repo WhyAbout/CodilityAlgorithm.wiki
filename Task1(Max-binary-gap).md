@@ -43,7 +43,7 @@
             } else if ( t == 0 && tGapLen >= 0 ) {
                 tGapLen ++;
             }
-            N >> 1;
+            N >>= 1;
         }
         return maxGapLen;
     }
