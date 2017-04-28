@@ -35,14 +35,11 @@
             int t = N % 2;
             // cout << " t = " << t << endl;
             if ( t == 1) {
-                if(tGapLen == -1){
-                    tGapLen++;
-                    continue;
-                }else if(tGapLen > maxGapLen) {
-                    // cout << "tGapLen = " << tGapLen << " maxGapLen = " << maxGapLen << endl;
+                if(tGapLen > maxGapLen) {
                     maxGapLen = tGapLen;
-                    tGapLen = 0;
                 }
+                // cout << "tGapLen = " << tGapLen << " maxGapLen = " << maxGapLen << endl;
+                tGapLen = 0;
             } else if ( t == 0 && tGapLen >= 0 ) {
                 tGapLen ++;
             }
