@@ -41,7 +41,7 @@
 
     int solution(vector<int> &A) {
         // write your code in C++14 (g++ 6.2.0)
-        int singleMan = A[0]
+        int singleMan = A[0];
         for(unsigned int i = 1; i < A.size(); ++i) {
             singleMan ^= A[i]
         }
