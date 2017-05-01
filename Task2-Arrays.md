@@ -38,6 +38,7 @@
     Copyright 2009–2017 by Codility Limited. All Rights Reserved. Unauthorized copying, publication or disclosure prohibited.
 
 #Solution 
+
     int solution(vector<int> &A) {
         // write your code in C++14 (g++ 6.2.0)
         int singleMan = A[0]
